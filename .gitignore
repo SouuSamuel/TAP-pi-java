@@ -1,0 +1,16 @@
+# Arquivos gerados pelo Maven
+target/
+
+# Variáveis de ambiente
+.env
+.env.*
+
+# Banco H2 local
+*.mv.db
+*.trace.db
+
+# Configurações de editores
+.vscode/
+.idea/
+# Logs de falha da JVM
+hs_err_pid*.log
