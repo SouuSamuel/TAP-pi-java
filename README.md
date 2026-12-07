@@ -8,11 +8,11 @@ O Conexão Musas é um marketplace das artesãs do Instituto Empodera / LaçosEm
 
 O site oficial do PI usa outro backend (Node/Fastify). Este módulo Java reimplementa o núcleo do domínio (usuários, lojas, produtos, pedidos, status e notificações) para atender aos requisitos da disciplina. Ele é independente do site.
 
-## Participantes
+## Grupo
 
 | Nome | Papel |
 | --- | --- |
-| Samuel Jesus | Líder e backend |
+| Samuel Jesus Gonzaga do Nascimento | Líder e backend |
 | Samuel Lara | Banco de dados |
 | Stella Azevedo | Frontend |
 
